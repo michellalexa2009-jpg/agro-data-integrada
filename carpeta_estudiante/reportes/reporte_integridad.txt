@@ -1,0 +1,22 @@
+REPORTE DE INTEGRIDAD DE DATOS
+=================================
+Fecha de generacion: 21/5/2026, 7:44:59
+
+Total de registros: 14
+Registros validos: 9
+Advertencias: 2
+Errores: 3
+Porcentaje de integridad: 64%
+
+Hallazgos principales:
+- [ERROR] CSV fila 4: Cantidad vacia
+- [ERROR] CSV fila 5: Cantidad no numerica
+- [WARNING] CSV fila 7: Responsable no asignado
+- [WARNING] CSV fila 8: Responsable no asignado
+- [ERROR] JSON fila 4: Producto de inventario vacio
+
+TODO-ESTUDIANTE-07: El reporte tiene varios datos erroneos como -5 café.
+Es totalmente diseñado que salgan estos errores y advertencias, ya que
+lo que hicimos fue añadir validaciones para que se verificara que no se
+esté trabajando con valores incorrectos, y no produzcamos errores lógicos sin
+advertencias.
